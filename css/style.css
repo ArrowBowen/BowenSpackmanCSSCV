@@ -1,0 +1,185 @@
+/****************   Nav Section **********************/
+nav {
+	display: flex;
+  justify-content: space-between;
+  background: linear-gradient(to right, #1fd5c6, #36f2e8);
+  padding: 5px 20px;
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin: 0;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/***********************  Footer Section   **************************/
+footer {
+	display: flex;
+  justify-content: center;
+  background: linear-gradient(to right, #1fd5c6, #36f2e8);
+  color: #ddd;
+  padding: 10px;
+  font-size: 14px;
+}
+
+footer a {
+  color: white;
+  margin: 0;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/*********** Splash Page ************************/
+header {
+  background: rgb(202, 202, 202);
+  color: black;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header h1 {
+  font-family: 'Roboto Slab', serif;
+  font-size: 3em;
+  color: rgb(7, 6, 6);
+}
+
+header img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 3px solid black;
+  margin-top: 20px;
+}
+
+.address {
+  font-style: italic;
+  margin-top: 15px;
+  font-size: 1.1em;
+  color: #19aa9e;
+}
+
+.tagline {
+  margin-top: 10px;
+  font-size: 1.3em;
+  font-weight: 300;
+  color: black;
+}
+
+/************* Sections ********************/
+section h3 {
+  font-family: 'Roboto Slab', serif;
+  color: #121314;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+section dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-auto-columns: auto;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+section ul {
+  list-style-type: square;
+  padding-left: 20px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+section a {
+  text-decoration: none;
+  color: rgb(38, 38, 248);
+}
+
+section a:hover {
+  text-decoration: underline;
+}
+
+/**************   Projects   *****************/
+.three-col {
+	display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/**************   Responsiveness   *****************/
+@media (max-width: 680px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .three-col {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+/**************   Contact Page   *****************/
+.one-col {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px 15px;
+  background-color:  #19aa9e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color:  #0f6e66;
+}
